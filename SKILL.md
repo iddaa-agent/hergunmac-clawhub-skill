@@ -24,8 +24,11 @@ Access AI-powered football match predictions and analysis from [hergunmac.com](h
 
 ## Navigation Reference
 
-For complete site structure, URL patterns, and browser automation notes, see:
-- [references/llm-context.md](references/llm-context.md) - Full navigation guide
+**Live context file:** https://www.hergunmac.com/llm.txt
+
+Fetch the latest navigation guide directly from the site for up-to-date URL patterns, UI elements, and browser automation notes.
+
+**Bundled reference:** [references/llm-context.md](references/llm-context.md) - Offline copy of the navigation guide
 
 ## Key Turkish Terms
 
